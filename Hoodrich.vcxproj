@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Hooks\AccumulateTime\AccumulateTime.cpp" />
+    <ClCompile Include="Hooks\AspectRatio\AspectRatio.cpp" />
+    <ClCompile Include="Hooks\CL_Move\CL_Move.cpp" />
+    <ClCompile Include="Hooks\CreateMove\CreateMove.cpp" />
+    <ClCompile Include="Hooks\DispatchEffect\DispatchEffect.cpp" />
+    <ClCompile Include="Hooks\FrameStageNotify\FrameStageNotify.cpp" />
+    <ClCompile Include="Hooks\GamemodeCall\GamemodeCall.cpp" />
+    <ClCompile Include="Hooks\GetClientInterp\GetClientInterp.cpp" />
+    <ClCompile Include="Hooks\GetViewModelFOV\GetVMFOV.cpp" />
+    <ClCompile Include="Hooks\Hooks.cpp" />
+    <ClCompile Include="Hooks\lj_str_new\lj_str_new.cpp" />
+    <ClCompile Include="Hooks\LuaError\LuaError.cpp" />
+    <ClCompile Include="Hooks\LuaInterface\LuaInterface.cpp" />
+    <ClCompile Include="Hooks\MakeLuaNULLEntity\MakeLuaNULLEntity.cpp" />
+    <ClCompile Include="Hooks\OverrideView\OverrideView.cpp" />
+    <ClCompile Include="Hooks\SendNetMsg\SendNetMsg.cpp" />
+    <ClCompile Include="Hooks\SwapBuffers\SwapBuffers.cpp" />
+    <ClCompile Include="Hooks\VAudioSpeex\VAudio.cpp" />
+    <ClCompile Include="Lua\API\API.cpp" />
+    <ClCompile Include="Lua\API\API\Linker.cpp" />
+    <ClCompile Include="Lua\API\API\Reflection.cpp" />
+    <ClCompile Include="Lua\Lua\LuaShared.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="SE\Classes\bitbuf.cpp" />
+    <ClCompile Include="SE\Classes\MD5.cpp" />
+    <ClCompile Include="SE\EnginePrediction.cpp" />
+    <ClCompile Include="SE\Entity\NVar\NVar.cpp" />
+    <ClCompile Include="SE\Simulation.cpp" />
+    <ClCompile Include="Util\Console\Console.cpp" />
+    <ClCompile Include="Util\FileSystem.cpp" />
+    <ClCompile Include="Util\Memory\Memory.cpp" />
+    <ClCompile Include="Util\MinHook\kiero.cpp" />
+    <ClCompile Include="Util\MinHook\src\buffer.c" />
+    <ClCompile Include="Util\MinHook\src\hde\hde32.c" />
+    <ClCompile Include="Util\MinHook\src\hde\hde64.c" />
+    <ClCompile Include="Util\MinHook\src\hook.c" />
+    <ClCompile Include="Util\MinHook\src\trampoline.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Hooks\AccumulateTime\AccumulateTime.h" />
+    <ClInclude Include="Hooks\AspectRatio\AspectRatio.h" />
+    <ClInclude Include="Hooks\CL_Move\CL_Move.h" />
+    <ClInclude Include="Hooks\DispatchEffect\DispatchEffect.h" />
+    <ClInclude Include="Hooks\FrameStageNotify\FrameStageNotify.h" />
+    <ClInclude Include="Hooks\GamemodeCall\GamemodeCall.h" />
+    <ClInclude Include="Hooks\GetClientInterp\GetClientInterp.h" />
+    <ClInclude Include="Hooks\GetViewModelFOV\GetVMFOV.h" />
+    <ClInclude Include="Hooks\Hooks.h" />
+    <ClInclude Include="Hooks\CreateMove\CreateMove.h" />
+    <ClInclude Include="Hooks\lj_str_new\lj_str_new.h" />
+    <ClInclude Include="Hooks\LuaError\LuaError.h" />
+    <ClInclude Include="Hooks\LuaInterface\LuaInterface.h" />
+    <ClInclude Include="Hooks\MakeLuaNULLEntity\MakeLuaNULLEntity.h" />
+    <ClInclude Include="Hooks\OverrideView\OverrideView.h" />
+    <ClInclude Include="Hooks\SendNetMsg\SendNetMsg.h" />
+    <ClInclude Include="Hooks\SwapBuffers\SwapBuffers.h" />
+    <ClInclude Include="Hooks\VAudioSpeex\VAudio.h" />
+    <ClInclude Include="Lua\API\API.h" />
+    <ClInclude Include="Lua\API\API\CBS.h" />
+    <ClInclude Include="Lua\API\API\CFunction.h" />
+    <ClInclude Include="Lua\API\API\ConVar.h" />
+    <ClInclude Include="Lua\API\API\CUserCmd.h" />
+    <ClInclude Include="Lua\API\API\FileSystem.h" />
+    <ClInclude Include="Lua\API\API\INetChannel.h" />
+    <ClInclude Include="Lua\API\API\Linker.h" />
+    <ClInclude Include="Lua\API\API\Reflection.h" />
+    <ClInclude Include="Lua\API\Lua.h" />
+    <ClInclude Include="Lua\API\Meta\CUserCmd.h" />
+    <ClInclude Include="Lua\API\Meta\NetChannel.h" />
+    <ClInclude Include="Lua\GMod\Helpers\AutoStack.h" />
+    <ClInclude Include="Lua\GMod\Helpers\CallbackSystem.h" />
+    <ClInclude Include="Lua\GMod\Helpers\CFuncHooker.h" />
+    <ClInclude Include="Lua\GMod\Helpers\Helpers.hpp" />
+    <ClInclude Include="Lua\GMod\Helpers\Interfaces.hpp" />
+    <ClInclude Include="Lua\GMod\Interface.h" />
+    <ClInclude Include="Lua\GMod\LuaBase.h" />
+    <ClInclude Include="Lua\GMod\LuaConVars.h" />
+    <ClInclude Include="Lua\GMod\LuaGameCallback.h" />
+    <ClInclude Include="Lua\GMod\LuaInterface.h" />
+    <ClInclude Include="Lua\GMod\LuaObject.h" />
+    <ClInclude Include="Lua\GMod\LuaShared.h" />
+    <ClInclude Include="Lua\GMod\Platform.hpp" />
+    <ClInclude Include="Lua\GMod\Types.h" />
+    <ClInclude Include="Lua\GMod\UserData.h" />
+    <ClInclude Include="Lua\Lua.h" />
+    <ClInclude Include="Lua\luajit\lauxlib.h" />
+    <ClInclude Include="Lua\luajit\lj_arch.h" />
+    <ClInclude Include="Lua\luajit\lj_bc.h" />
+    <ClInclude Include="Lua\luajit\lj_def.h" />
+    <ClInclude Include="Lua\luajit\lj_frame.h" />
+    <ClInclude Include="Lua\luajit\lj_gc.h" />
+    <ClInclude Include="Lua\luajit\lj_lua.h" />
+    <ClInclude Include="Lua\luajit\lj_obj.h" />
+    <ClInclude Include="Lua\luajit\lj_state.h" />
+    <ClInclude Include="Lua\luajit\lua.h" />
+    <ClInclude Include="Lua\luajit\lua.hpp" />
+    <ClInclude Include="Lua\luajit\luaconf.h" />
+    <ClInclude Include="Lua\luajit\luajit.h" />
+    <ClInclude Include="Lua\luajit\lualib.h" />
+    <ClInclude Include="Lua\Lua\AutoStack.h" />
+    <ClInclude Include="Lua\Lua\CallbackSystem.h" />
+    <ClInclude Include="Lua\Lua\CFunction.h" />
+    <ClInclude Include="Lua\Lua\LJ\lauxlib.h" />
+    <ClInclude Include="Lua\Lua\LJ\lua.h" />
+    <ClInclude Include="Lua\Lua\LJ\lua.hpp" />
+    <ClInclude Include="Lua\Lua\LJ\luaconf.h" />
+    <ClInclude Include="Lua\Lua\LJ\luajit.h" />
+    <ClInclude Include="Lua\Lua\LJ\lualib.h" />
+    <ClInclude Include="Lua\Lua\LuaBase.h" />
+    <ClInclude Include="Lua\Lua\LuaShared.h" />
+    <ClInclude Include="SE\Classes\bitbuf.h" />
+    <ClInclude Include="SE\Classes\CClientState.h" />
+    <ClInclude Include="SE\Classes\CGlobalVars.h" />
+    <ClInclude Include="SE\Classes\Color.h" />
+    <ClInclude Include="SE\Classes\Const.h" />
+    <ClInclude Include="SE\Classes\CUserCmd.h" />
+    <ClInclude Include="SE\Classes\CViewSetup.h" />
+    <ClInclude Include="SE\Classes\DataMap.h" />
+    <ClInclude Include="SE\Classes\IMoveHelper.h" />
+    <ClInclude Include="SE\Classes\INetChannel.h" />
+    <ClInclude Include="SE\Classes\MD5.h" />
+    <ClInclude Include="SE\Classes\UtlVector.h" />
+    <ClInclude Include="SE\EnginePrediction.h" />
+    <ClInclude Include="SE\Entity\CBaseEntity.h" />
+    <ClInclude Include="SE\Entity\NVar\ClientClass.h" />
+    <ClInclude Include="SE\Entity\NVar\DTRecv.h" />
+    <ClInclude Include="SE\Entity\NVar\NVar.h" />
+    <ClInclude Include="SE\Interfaces\CHLClient.h" />
+    <ClInclude Include="SE\Interfaces\CInput.h" />
+    <ClInclude Include="SE\Interfaces\ClientModeShared.h" />
+    <ClInclude Include="SE\Interfaces\CLuaShared.h" />
+    <ClInclude Include="SE\Interfaces\ConVar.h" />
+    <ClInclude Include="SE\Interfaces\CPrediction.h" />
+    <ClInclude Include="SE\Interfaces\CRC32.h" />
+    <ClInclude Include="SE\Interfaces\CVRenderView.h" />
+    <ClInclude Include="SE\Interfaces\IClientEntityList.h" />
+    <ClInclude Include="SE\Interfaces\IGameEvents.h" />
+    <ClInclude Include="SE\Interfaces\IMemAlloc.h" />
+    <ClInclude Include="SE\Interfaces\IMoveHelper.h" />
+    <ClInclude Include="SE\Interfaces\IMovement.h" />
+    <ClInclude Include="SE\Interfaces\INetChannel.h" />
+    <ClInclude Include="SE\Interfaces\ISurface.h" />
+    <ClInclude Include="SE\Interfaces\IVEngineClient.h" />
+    <ClInclude Include="SE\Simulation.h" />
+    <ClInclude Include="SE\Vector.h" />
+    <ClInclude Include="SE\SE.h" />
+    <ClInclude Include="Steamworks\ISteamClient.h" />
+    <ClInclude Include="Steamworks\ISteamFriends.h" />
+    <ClInclude Include="Steamworks\ISteamGameServer.h" />
+    <ClInclude Include="Steamworks\ISteamGameServerStats.h" />
+    <ClInclude Include="Steamworks\isteamhttp.h" />
+    <ClInclude Include="Steamworks\isteammatchmaking.h" />
+    <ClInclude Include="Steamworks\isteamnetworking.h" />
+    <ClInclude Include="Steamworks\isteamnetworkingmessages.h" />
+    <ClInclude Include="Steamworks\isteamnetworkingsockets.h" />
+    <ClInclude Include="Steamworks\isteamnetworkingutils.h" />
+    <ClInclude Include="Steamworks\isteamuser.h" />
+    <ClInclude Include="Steamworks\isteamuserstats.h" />
+    <ClInclude Include="Steamworks\isteamutils.h" />
+    <ClInclude Include="Steamworks\matchmakingtypes.h" />
+    <ClInclude Include="Steamworks\steamclientpublic.h" />
+    <ClInclude Include="Steamworks\steamencryptedappticket.h" />
+    <ClInclude Include="Steamworks\steamhttpenums.h" />
+    <ClInclude Include="Steamworks\steamnetworkingfakeip.h" />
+    <ClInclude Include="Steamworks\steamnetworkingtypes.h" />
+    <ClInclude Include="Steamworks\steamps3params.h" />
+    <ClInclude Include="Steamworks\steamtypes.h" />
+    <ClInclude Include="Steamworks\steamuniverse.h" />
+    <ClInclude Include="Steamworks\steam_api.h" />
+    <ClInclude Include="Steamworks\steam_api_common.h" />
+    <ClInclude Include="Steamworks\steam_api_internal.h" />
+    <ClInclude Include="Steamworks\steam_gameserver.h" />
+    <ClInclude Include="Util\Console\Console.h" />
+    <ClInclude Include="Util\Console\Dye.hpp" />
+    <ClInclude Include="Util\FileSystem.h" />
+    <ClInclude Include="Util\Memory\Memory.h" />
+    <ClInclude Include="Util\Memory\VMT.h" />
+    <ClInclude Include="Util\MinHook\kiero.h" />
+    <ClInclude Include="Util\MinHook\MinHook.h" />
+    <ClInclude Include="Util\MinHook\src\architecture.h" />
+    <ClInclude Include="Util\MinHook\src\buffer.h" />
+    <ClInclude Include="Util\MinHook\src\hde\hde32.h" />
+    <ClInclude Include="Util\MinHook\src\hde\hde64.h" />
+    <ClInclude Include="Util\MinHook\src\hde\table32.h" />
+    <ClInclude Include="Util\MinHook\src\hde\table64.h" />
+    <ClInclude Include="Util\MinHook\src\trampoline.h" />
+    <ClInclude Include="Util\Util.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{CEAFD80C-3AC4-00BE-0346-A41D6F19FDEE}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Hoodrich</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>.\Build\</OutDir>
+    <IntDir>.\Build\Intermediate\</IntDir>
+    <TargetName>Hoodrich</TargetName>
+    <TargetExt>.dll</TargetExt>
+    <LibraryPath>$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg">
+    <VcpkgEnableManifest>false</VcpkgEnableManifest>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <VcpkgInstalledDir>
+    </VcpkgInstalledDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;VC_EXTRALEAN;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(DXSDK_DIR)Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Gw /Gy %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp23</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+      <LanguageStandard_C>stdclatest</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalLibraryDirectories>$(DXSDK_DIR)Lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <ImportLibrary>bin\x64\Release\Hoodrich.lib</ImportLibrary>
+      <AdditionalOptions>/OPT:REF /OPT:ICF %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
