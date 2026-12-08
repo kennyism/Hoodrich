@@ -7,4 +7,4 @@ has some goodies to learn off such as:
 - engine prediction
 - detection mitigations
 
-this is super scuffed so dont expect it to run good (it worked good though)
+this is super scuffed so dont expect it to look good (it worked good though)
